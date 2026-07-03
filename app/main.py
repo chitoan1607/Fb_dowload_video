@@ -105,10 +105,10 @@ async def health_check():
         "version": settings.API_VERSION,
         "service": "Facebook Video Downloader API"
     }
-@app.route('/ping', methods=['GET', 'HEAD'])
-#ping server
+@app.get('/ping')
+@app.head('/ping')
 def ping():
-    return "Ping Th�nh C�ng", 200
+    return "Ping Th�nh C�ng"
 # Main video download endpoint
 @app.post("/download", response_model=VideoDownloadResponse)
 async def download_video(
