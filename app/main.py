@@ -97,7 +97,7 @@ async def root():
     return FileResponse("static/index.html")
 
 # Health check endpoint
-@app.get("/health", methods=['GET', 'HEAD'])
+@app.router("/health", methods=['GET', 'HEAD'])
 async def health_check():
     """Health check endpoint"""
     return {
