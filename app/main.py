@@ -106,8 +106,8 @@ async def health_check():
         "version": settings.API_VERSION,
         "service": "Facebook Video Downloader API"
     }
-@app.get('/ping')
-@app.head('/ping')
+@app.get("/ping")
+@app.head("/ping")
 def ping():
     return "Ping Th�nh C�ng"
 # Main video download endpoint
